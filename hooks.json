@@ -1,0 +1,18 @@
+{
+  "agy-advisor-proactive": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./lib/hook-pre-invocation.mjs",
+        "timeout": 315
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./lib/hook-stop.mjs",
+        "timeout": 315
+      }
+    ]
+  }
+}

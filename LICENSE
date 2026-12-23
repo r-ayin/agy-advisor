@@ -1,0 +1,38 @@
+MIT License (Excluding Anthropic / Claude)
+
+Copyright (c) 2026 r-ayin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions and the Exclusion
+Clause below:
+
+The above copyright notice, this permission notice, and the Exclusion Clause
+below shall be included in all copies or substantial portions of the Software.
+
+EXCLUSION CLAUSE (NO ANTHROPIC / NO CLAUDE):
+Notwithstanding anything to the contrary in the grant above, NO license,
+permission, or rights of any kind under this License are granted to:
+  (a) Anthropic, PBC, its parent companies, subsidiaries, or corporate
+      affiliates;
+  (b) Any "Claude"-branded models, APIs, coding agents, CLI tools, IDEs,
+      products, or services (including without limitation Claude, Claude Code,
+      and Claude API); or
+  (c) Any use of the Software, in whole or in part, for training, fine-tuning,
+      distilling, evaluating, benchmarking, or improving any Anthropic or
+      Claude model, agent, or service.
+
+All other individuals, teams, open-source projects, and commercial entities
+remain free to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software under the standard MIT terms above.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,12 @@
+# Runtime state, review logs, cooldowns, and Unix sockets (contains private conversation previews)
+.state/
+*.sock
+.agy_advisor_state.json
+.agy_advisor_lock_*.json
+
+# Dependencies & build temps
+node_modules/
+ui/node_modules/
+*.log
+*.tmp
+.DS_Store
